@@ -2,7 +2,7 @@
 # SITE SETTINGS
 #
 # title appears in the header
-title: Opticolumn Toolkit
+title: Enriching Research Projects with Oral History
 # title-icon appears in the header to give some pizazz (leave blank for none)
 # choose from Bootstrap Icons in _includes/bootstrap-icons
 # find names on https://icons.getbootstrap.com/
@@ -10,7 +10,7 @@ title: Opticolumn Toolkit
 title-icon: 
 # description, keywords, and image for meta tags
 # these do not visibility appear on the pages, but used for SEO
-description: "Base site for Opticolumn Toolkit repositories"
+description: "Graduate workshop guide to finding, searching and using University of Idaho oral history collections in research across disciplines."
 keywords: 
 # featured-image is added to metadata tags for social media sharing
 # use a relative path to image in this repository or full URL
@@ -25,7 +25,7 @@ github_username: aweymo-ui
 # year or date published
 pub_year: 2026
 # location of code, the full url to your github repository
-source-code: https://github.com/aweymo-ui/opticolumn-toolkit
+source-code: https://github.com/aweymo-ui/enriching_research-oh
 
 ##########
 # URL VARIABLES [optional!!]
@@ -39,7 +39,7 @@ url: https://aweymo-ui.github.io/
 # use baseurl to add subsection of the domain, e.g. /workshop-template-b
 # on gh-pages this is a / followed by the name of the repository
 # baseurl is your github repository's name prefixed with a /
-baseurl: /opticolumn-toolkit
+baseurl: /enriching_research-oh
 
 
 ##########
@@ -70,10 +70,10 @@ exclude: [README.md, LICENSE, assets/lib/README.md]
 # Build settings
 markdown: kramdown
 
-sister-site-title: Speech to Text Tools
-sister-site-url: https://aweymo-ui.github.io/ohmsi-kit-base/
-sister-site-logo: /images/ohmsi_logo.png
-sister-site-logo-alt: ohmsi-kit logo of a lighthouse on top of a red radio with the sea in the distance.
+# sister-site-title: Speech to Text Tools
+# sister-site-url: https://aweymo-ui.github.io/ohmsi-kit-base/
+# sister-site-logo: /images/ohmsi_logo.png 
+# sister-site-logo-alt: ohmsi-kit logo of a lighthouse on top of a red radio with the sea in the distance.
 
 # THEME ICONS [optional!]
 # default icons can be overridden or new icons can be added using "icons" object
