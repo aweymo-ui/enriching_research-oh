@@ -104,6 +104,8 @@ details.section {
 
 // ---------- Hero logo ----------
 
+$hero-logo-opacity: .85;     // 90% transparent; use .9 for 10% transparent
+
 .hero-logo-wrap {
   text-align: center;
   margin: 1rem 0 2rem;
@@ -113,7 +115,7 @@ details.section {
     content: "";
     position: absolute;
     inset: 10% 25%;
-    background: radial-gradient(circle, rgba(255, 223, 128, .55), transparent 65%);
+    background: radial-gradient(circle, rgba(255, 223, 128, .55), transparent 75%);
     filter: blur(20px);
     animation: beam 4s ease-in-out infinite;
     z-index: 0;
@@ -127,6 +129,7 @@ details.section {
   width: 100%;
   height: auto;
   margin: 0 auto;
+  opacity: $hero-logo-opacity;
 
   @media (min-width: 768px) { width: 50%; }
 
@@ -142,7 +145,7 @@ details.section {
 
 @keyframes rise-in {
   from { opacity: 0; transform: translateY(15px); }
-  to   { opacity: 1; transform: none; }
+  to   { opacity: $hero-logo-opacity; transform: none; }
 }
 
 @keyframes beam {
